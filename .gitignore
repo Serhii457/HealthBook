@@ -1,21 +1,4 @@
-# Node
-/frontend/node_modules
-/frontend/dist
-
-# Java
-/backend/target
-
-# IDE
 .idea
 *.iml
 
-# OS
-.DS_Store
-Thumbs.db
 
-# Env
-.env
-
-backend/src/main/resources/static/*
-!backend/src/main/resources/static/index.html
-!backend/src/main/resources/static/assets/
